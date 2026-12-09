@@ -1,1 +1,0 @@
-print("Benny elsker å forke alle på github")
