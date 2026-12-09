@@ -1,7 +1,5 @@
 import numpy as np
 import pygame
-
-print("Benjamin ukter rart")
 """
 contains the scalar fields that the world is built up of. Was originally planning to add more meshes 
 and more complexity to the landscape (like a gore mesh for the rats)
